@@ -15,4 +15,4 @@ Welcome to the PROBE_268 wiki!
 ![PHOTO-2021-12-30-09-38-29](https://user-images.githubusercontent.com/96853574/147849988-060c4ce6-f710-4f7f-a07a-a983cd8a9675.jpg)
 
 
-![PHOTO-2021-12-30-09-38-14](https://user-images.githubusercontent.com/96853574/147849960-ca9a7e3b-0fb8-484d-ac4a-6968ea3f67a3.jpg)
+![](https://user-images.githubusercontent.com/96825933/147880330-c41535e1-92c3-46c0-b587-585f9fa727f2.jpeg)
