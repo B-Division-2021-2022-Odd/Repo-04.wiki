@@ -1,4 +1,4 @@
-## Questions
+
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |-----|---------|-------|---------|--------|----------|
 |1|Should the can be automatic or manual?|The can should be automatic |Y|
