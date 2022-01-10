@@ -3,13 +3,13 @@
 |-----|---------|-------|---------|--------|----------|
 |1|Should the can be automatic or manual?|The can should be automatic |Y|
 |2|Should the can be movable or fixed?|The can should be movable |Y|
-|3|What should be the size of the can?||||Y|
-|4|How much should be the limit of the waste?||||Y|
+|3|What should be the size of the can?|MEDIUM|Y|
+|4|How much should be the limit of the waste?|Upto 2-2.5L|||Y|
 |5|What should be the maximum weight of the can?|Lesser the better|||Y|
 |6|Should the machine be user friendly?|Yes |Y|
 |7|How much can the smart can can cost?|Rs.3000|||Y|
 |8|Should it have any indicator?|It should have indicator to signal when it is filled||Y|
-|9|What should be the color of the can?|It should be blue in color|||Y|
+|9|What should be the color of the can?|It should be blue in color|Y|
 |10|When should the product be delivered?|It should be delivered within 3 months|||Y|
 |11|What should be the shape of the can?|It should be cuboidal in shape|||Y|
 |12|Should it be battery operated or electricity operated?|It should be rechargeable battery|||Y|
