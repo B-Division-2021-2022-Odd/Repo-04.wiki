@@ -13,9 +13,8 @@
 |10|When should the product be delivered?|It should be delivered within 3 months|||Y|
 |11|What should be the shape of the can?|It should be cuboidal in shape|Y|
 |12|Should it be battery operated or electricity operated?|It should be rechargeable battery|Y|
-|13|Should it look fancy?|No|Y|
-|14|What should be maximum capacity of the can?|4-5ltrs|||Y|
-|15|Should the bin be able to indicate danger|It should be able to detect and alert|Y|
+|13|Should it look fancy?|No |Y|
+|14|Should the bin be able to indicate danger |It should be able to detect and alert|Y|
 
 ### 1.1 Identify Client's Objectives
 |SL.NO|OBEJECTIVES|
@@ -23,33 +22,30 @@
 |1|The can should be automatic
 |2|The can should be able to intimate on danger
 |3|The product must be user friendly
-|4|The bin should be moveable
+|4|The bin should be movable
 |5|Color of the bin must be blue 
 |6|Shape of the bin must be cuboidal
 |7|Must run on rechargeable battery
-|8|It shouldnt be fancy in looks
+|8|It should not be fancy in looks
   
-   **_Problem Definition 1.1:-_** The design should be automatic, easily movable, and user friendly in nature.
+   **_Problem Definition 1.1:-_** The design should be automatic, easily movable, and user friendly in nature. The color of the bin should be blue
 
 ### 1.2 Identify Constraints
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
 |1|The size of the can should be able to hold 2-2.5 ltrs
-|2|
-|3|
-|4|
-|5|
-|6|
-|7|
-|8|
-|9|
-|10|
+|2|The maximum weight of the can should be 2kg
+|3|The cost of the smart bin should be Rs.3000
+|4|The porduct should be delivered within 3 months
 
 **_Problem Definition 1.2:-_** The design should be automatic, easily movable, and user friendly in nature.
 
 ### 1.3 Establish Functions
 |SL.NO|FUNCTIONS|
 |-----|---------|
-|1|
+|1|The can should be able to open and close the lid
+|2|The can should have indication system
+|3|The bin should be able to sense activities
+|4|
 
 **_Problem Definition 1.3:-_** The design should be automatic, easily movable, and user friendly in nature.
