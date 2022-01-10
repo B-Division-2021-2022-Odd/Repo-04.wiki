@@ -34,7 +34,7 @@
 ### 1.2 Identify Constraints
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
-|1|The size of the can should be -------
+|1|The size of the can should be able to hold 2-2.5 ltrs
 |2|
 |3|
 |4|
