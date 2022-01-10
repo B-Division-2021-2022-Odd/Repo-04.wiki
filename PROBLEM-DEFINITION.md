@@ -27,7 +27,7 @@
 |6|Must run on rechargeable battery
 |7|It should not be fancy in looks
   
-   **_Problem Definition 1.1:-_** The design should be automatic, easily movable, and user friendly in nature. The color of the bin should be blue
+   **_Problem Definition 1.1:-_** Design a system where the can should be automatic, should be user friendly ,cuboidal in shape ,rechargeable battery, blue in color ,should be able to intimate danger, and should not look fancy.
 
 ### 1.2 Identify Constraints
 |SL.NO|CONSTRAINTS|
@@ -35,9 +35,9 @@
 |1|The size of the can should be able to hold 2-2.5 ltrs
 |2|The maximum weight of the can should be 2kg
 |3|The cost of the smart bin should be Rs.3000
-|4|The porduct should be delivered within 3 months
+|4|The product should be delivered within 3 months
 
-**_Problem Definition 1.2:-_** The design should be automatic, easily movable, and user friendly in nature.
+**_Problem Definition 1.2:-_**  Design a system where the can should be automatic, should be user friendly ,cuboidal in shape , rechargeable battery ,blue in color, should be able to intimate danger ,and should not look fancy .The size of the can should be able to hold 2-2.5ltrs with maximum weight of 2.5 kg ,which should cost around Rs 3000,and should be delivered within 3 months.
 
 ### 1.3 Establish Functions
 |SL.NO|FUNCTIONS|
@@ -48,4 +48,6 @@
 |4|Segregation is possible
 |5|The movement should be free and easy
 
-**_Problem Definition 1.3:-_** Design a system where the can should be automatic, should
+
+
+**_Problem Definition 1.3:-_** Design a system where the can should be automatic, should be user friendly, cuboidal in shape, rechargeable battery ,blue in color, should be able to intimate danger ,and should not look fancy .The size of the can should be able to hold 2-2.5ltrs with maximum weight of 2.5 kg, which should cost around Rs 3000,and should be delivered within 3 months .The can should be able to open and close the lid which should have an indication system, which can segregate the waste and  which can sense activities and move free and easily.
