@@ -48,4 +48,4 @@
 |4|Segregation is possible
 |5|The movement should be free and easy
 
-**_Problem Definition 1.3:-_** The design should be automatic, easily movable, and user friendly in nature.
+**_Problem Definition 1.3:-_** Design a system where the can should be automatic, should
