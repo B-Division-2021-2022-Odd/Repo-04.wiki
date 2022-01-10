@@ -15,6 +15,7 @@
 |12|Should it be battery operated or electricity operated?|It should be rechargeable battery|Y|
 |13|Should it look fancy?|No|Y|
 |14|What should be maximum capacity of the can?|4-5ltrs|||Y|
+|15|Should the bin be able to indicate danger|It should be able to detect and alert|Y|
 
 ### 1.1 Identify Client's Objectives
 |SL.NO|OBEJECTIVES|
@@ -22,7 +23,11 @@
 |1|The can should be automatic
 |2|The can should be able to intimate on danger
 |3|The product must be user friendly
-|4|
+|4|The bin should be moveable
+|5|Color of the bin must be blue 
+|6|Shape of the bin must be cuboidal
+|7|Must run on rechargeable battery
+|8|It shouldnt be fancy in looks
   
    **_Problem Definition 1.1:-_** The design should be automatic, easily movable, and user friendly in nature.
 
