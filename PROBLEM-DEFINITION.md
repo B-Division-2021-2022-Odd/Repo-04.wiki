@@ -14,7 +14,7 @@
 |11|What should be the shape of the can?|It should be cuboidal in shape|Y|
 |12|Should it be battery operated or electricity operated?|It should be rechargeable battery|Y|
 |13|Should it look fancy?|No|Y|
-|14|What should be maximum capacity of the can?|4-5ltrs||Y|
+|14|What should be maximum capacity of the can?|4-5ltrs|||Y|
 
 ### 1.1 Identify Client's Objectives
 |SL.NO|OBEJECTIVES|
@@ -22,6 +22,7 @@
 |1|The can should be automatic
 |2|The can should be able to intimate on danger
 |3|The product must be user friendly
+|4|
   
    **_Problem Definition 1.1:-_** The design should be automatic, easily movable, and user friendly in nature.
 
