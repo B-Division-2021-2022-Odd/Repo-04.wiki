@@ -34,7 +34,7 @@
 |3|The cost of the trash can should be Rs.3000
 |4|The product should be delivered within 3 months
 
-**_Problem Definition 1.2:-_**  Design a system where the trash can should be automatic, user friendly , mobile, medium in size and should run on a rechargeable battery. The trash can should be able to hold 2-2.5ltrs with maximum weight of 2.5 kg ,which should cost around Rs 3000,and should be delivered within 3 months.
+**_Problem Definition 1.2:-_**  Design a system where the trash can should be automatic, user friendly , mobile, medium in size and should run on a rechargeable battery. The trash can should be able to hold 2-2.5ltrs with maximum weight of 2 kg ,which should cost around Rs 3000,and should be delivered within 3 months.
 
 ### 1.3 Establish Functions
 |SL.NO|FUNCTIONS|
@@ -46,4 +46,4 @@
 
 
 
-**_Problem Definition 1.3:-_** Design a system where the trash can should be automatic, user friendly, mobile, medium in size and should run on a rechargeable battery. The trash can should be able to hold 2-2.5ltrs with maximum weight of 2.5 kg, which should cost around Rs 3000,and should be delivered within 3 months. The trash can should be able to open and close the lid and have an indication system, which can segregate the wastes.
+**_Problem Definition 1.3:-_** Design a system where the trash can should be automatic, user friendly, mobile, medium in size and should run on a rechargeable battery. The trash can should be able to hold 2-2.5ltrs with maximum weight of 2 kg, which should cost around Rs 3000,and should be delivered within 3 months. The trash can should be able to open and close the lid and have an indication system, which can segregate the wastes.
