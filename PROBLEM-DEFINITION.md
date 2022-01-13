@@ -10,7 +10,7 @@
 |7|How much can the trash can can cost?|Rs.3000|||Y|
 |8|Should it have any indicator?|It should have indicator to signal when it is filled||Y|
 |9|When should the product be delivered?|It should be delivered within 3 months|||Y|
-|10|Should it be battery operated?|It should run on a rechargeable battery |Y|
+|10|What must be the energy source for the trash can?|It should run on a rechargeable battery |Y|
 |11|Should the trash can be able to open and close the lid?|Yes ||Y||
 |12|Should the trash can be able to segregate wastes?|Segregation should be made possible||Y||
 |13|Should the trash can be able to sense motion?| Should be able to sense motion.||Y||
