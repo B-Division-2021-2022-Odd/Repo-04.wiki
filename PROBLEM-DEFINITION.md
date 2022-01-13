@@ -1,4 +1,4 @@
-## QUESTIONS
+## QUESTIONS TO THE CLIENT:
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |-----|---------|-------|---------|--------|----------|
 |1|Should the trash can be automatic?|The trash can should be automatic |Y|
@@ -12,8 +12,7 @@
 |9|When should the product be delivered?|It should be delivered within 3 months|||Y|
 |10|What must be the energy source for the trash can?|It should run on a rechargeable battery |Y|
 |11|Should the trash can be able to open and close the lid?|Yes ||Y||
-|12|Should the trash can be able to segregate wastes?|Segregation should be made possible||Y||
-|13|Should the trash can be able to sense motion?| Should be able to sense motion.||Y||
+|12|Should the trash can be able to sense motion?| Should be able to sense motion.||Y||
 
 ### 1.1 Identify Client's Objectives
 |SL.NO|OBEJECTIVES|
