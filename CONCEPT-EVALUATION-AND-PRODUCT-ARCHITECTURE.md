@@ -1,4 +1,4 @@
-## ASSIGN WEIGHTS TO THE OBJECTIVES:## ## 
+## ASSIGN WEIGHTS TO THE OBJECTIVES:
 
 |OBJECTIVE|WEIGHTS|
 |---------|-------|
@@ -20,7 +20,7 @@
 |Score(-)|-|-6|-10|-5|0|
 |TOTAL|33|23|14|19|29|
 
-## 5.1 JUSTIFICATION FOR SCORES GIVEN## 
+## 5.1 JUSTIFICATION FOR SCORES GIVEN
 |Design No|Objective|Score Allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
 |1|Automatic|"+"|few functions worked automatically|	
