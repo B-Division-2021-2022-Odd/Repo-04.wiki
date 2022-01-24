@@ -21,8 +21,6 @@ Total|	46|	35|	44|	0|	39|
 5.1 JUSTIFICATION FOR SCORES GIVEN
 |Design No|Objective|Score Allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
-					
-	
 |1|	Automatic|	"+"|	few functions worked automatically|	
 	Ease of Use|	"+"|	could be used|	
 	Portability|	"-"|	little big in size|	
