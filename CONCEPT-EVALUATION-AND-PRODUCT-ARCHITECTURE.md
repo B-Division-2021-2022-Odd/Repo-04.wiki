@@ -42,10 +42,41 @@
  || Ease of Use|"+"|good ,can be used| 	
  || Portability|0|not great|	
  || Aesthetic|"+"|good in look|	
- || Battery operated|"+"|to an extinct|	
+ || Battery operated|"+"|to an extinct|
+## 5.3 PRODUCT ARCHITECTURE:	
 
 ## FUNCTION CLUSTERING
 
 ![TRASH CAN FC](https://user-images.githubusercontent.com/96825933/150756474-e9616f84-7556-4ba0-bad8-aa5ee0be1688.png)
+
+## SUB SYSTEMS LIST:
+|SL NO.|Subsystems|
+|------|----------|
+|1|Trash Collection Unit|
+|2|Moving unit|
+|3|Indication unit|
+
+## INTERACTION DETAILS:
+|Trash Collection Unit|Moving Unit|Indication Unit|
+|---------------------|-----------|---------------|
+|Energy|NO|YES|
+|Data|YES|YES|
+|Material|NO|NO|
+
+|Moving Unit|Trash Collection Unit|Indication Unit|
+|-----------|---------------------|---------------|
+|Energy|NO|NO|
+|Data|YES|YES|
+|Material|NO|NO|
+
+|Indication Unit|Trash Collection Unit|Moving Unit|
+|---------------|---------------------|-----------|
+|Energy|NO|NO|
+|Data|YES|YES|
+|Material|NO|NO|
+
+
+
+ 
 
 
