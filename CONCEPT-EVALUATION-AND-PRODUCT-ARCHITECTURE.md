@@ -2,21 +2,23 @@ ASSIGN WEIGHTS TO THE OBJECTIVES
 
 |OBJECTIVE|WEIGHTS|
 |---------|-------|
-|Public Use||
-|Different Compartments||
-|Aesthetic|2|
-|Fully Automated|7|
+|Automatic| 8|
+|User friendly| 7|
+|Portability| 9|
+|Aesthetic|5|
+|Battery operated|4|
 
 PUGH CHART
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design4|
 |-----------------|-------|--------|--------|--------|-------|
-Public Use|	5|	++|	++|	Datum|	+|
-Different Compartments|	9|	+|	++|	Datum|	++|
-Aesthetic|	2|	+|	+|	Datum|	+|
-Fully Automated|	7|	++|	++|	Datum|	++|
-Score(+)|	46|	35|	44|	0|	39|
-Score(-)|	-|	-|	-|	-|	-|
-Total|	46|	35|	44|	0|	39|
+|Automatic| 8|"+"|"+"|"+"|"+"|
+|User friendly| 7|"+"|"+"|"+"|"+"|
+|Portability| 9|"-"|0|0|0|
+|Aesthetic| 5|"+"|"-"|"-"|"+"|
+|Battery operated| 4|"+"|"+"|"+"|"+"|
+|Score(+)|33|29|24|24|29|
+|Score(-)|-|-6|-10|-5|0|
+|TOTAL|33|23|14|19|29|
 
 5.1 JUSTIFICATION FOR SCORES GIVEN
 |Design No|Objective|Score Allocated|Justification for the score|
