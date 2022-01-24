@@ -44,3 +44,8 @@
  || Aesthetic|"+"|good in look|	
  || Battery operated|"+"|to an extinct|	
 
+## FUNCTION CLUSTERING
+
+![TRASH CAN FC](https://user-images.githubusercontent.com/96825933/150756474-e9616f84-7556-4ba0-bad8-aa5ee0be1688.png)
+
+
