@@ -20,7 +20,7 @@
 |Score(-)|-|-6|-10|0|0|
 |TOTAL|33|23|14|0|29|
 
-## ** JUSTIFICATION FOR SCORES GIVEN** 
+## 5.1 JUSTIFICATION FOR SCORES GIVEN** 
 |Design No|Objective|Score Allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
 |1|Automatic|"+"|few functions worked automatically|	
@@ -43,20 +43,23 @@
  || Portability|0|not great|	
  || Aesthetic|"+"|good in look|	
  || Battery operated|"+"|to an extinct|
+
 ## 5.3 PRODUCT ARCHITECTURE:	
 
-## FUNCTION CLUSTERING
+## 5.4 FUNCTION CLUSTERING:
 
 ![TRASH CAN FC](https://user-images.githubusercontent.com/96825933/150756474-e9616f84-7556-4ba0-bad8-aa5ee0be1688.png)
 
-## SUB SYSTEMS LIST:
+## INTERACTION BETWEEN SUBSYSTEM:
+
+### SUB SYSTEMS LIST:
 |SL NO.|Subsystems|
 |------|----------|
 |1|Trash Collection Unit|
 |2|Moving unit|
 |3|Indication unit|
 
-## INTERACTION DETAILS:
+###  INTERACTION DETAILS:
 |Trash Collection Unit|Moving Unit|Indication Unit|
 |---------------------|-----------|---------------|
 |Energy|NO|YES|
